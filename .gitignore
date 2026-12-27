@@ -1,0 +1,15 @@
+node_modules/
+coverage/
+*.tgz
+*.log
+.DS_Store
+.env
+.env.*
+!.env.example
+.serena/
+.tmp/
+# Keep transcripts and local reports out of commits.
+*.jsonl
+*.ndjson
+turnbloat-report*.json
+!test/fixtures/*.jsonl

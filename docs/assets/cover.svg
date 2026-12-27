@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" role="img" aria-label="Turnbloat · Session profiler"><title>Turnbloat · Session profiler</title>
+<rect x="0" y="0" width="1280" height="640" fill="#ebf2ec" rx="0"></rect>
+<rect x="753" y="0" width="527" height="640" fill="#123c32" rx="0"></rect>
+<path d="M753 135H1280" stroke="#2c5549" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 7"></path>
+<path d="M753 252H1280" stroke="#2c5549" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 7"></path>
+<path d="M753 369H1280" stroke="#2c5549" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 7"></path>
+<path d="M753 486H1280" stroke="#2c5549" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 7"></path>
+<path d="M815 0V640" stroke="#2c5549" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 7"></path>
+<path d="M932 0V640" stroke="#2c5549" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 7"></path>
+<path d="M1049 0V640" stroke="#2c5549" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 7"></path>
+<path d="M1166 0V640" stroke="#2c5549" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 7"></path>
+<g transform="translate(80 78) scale(1.46)"><path d="M1 19 8 15v21H1zM11 13l7-4v27h-7zM21 7l7-4v33h-7z" stroke="none" stroke-width="0" fill="#123c32" stroke-linecap="round" stroke-linejoin="round"></path><path d="m31 12 7-4v28h-7z" stroke="none" stroke-width="0" fill="#e95925" stroke-linecap="round" stroke-linejoin="round"></path></g>
+<text x="166" y="117" font-family="Consolas, monospace" font-size="20" font-weight="600" fill="#123c32" letter-spacing="2">SESSION PROFILER</text>
+<text x="73" y="278" font-family="Segoe UI, Arial, sans-serif" font-size="108" font-weight="740" fill="#123c32" letter-spacing="-6.5">Turnbloat</text>
+<text x="80" y="366" font-family="Segoe UI, Arial, sans-serif" font-size="43" font-weight="500" fill="#123c32" letter-spacing="-1.4">Find the lines behind</text>
+<text x="80" y="420" font-family="Segoe UI, Arial, sans-serif" font-size="43" font-weight="680" fill="#123c32" letter-spacing="-1.4">a growing session.</text>
+<path d="M81 546V535l22 -12V546Z" stroke="none" stroke-width="0" fill="#27755e" stroke-linecap="round" stroke-linejoin="round"></path>
+<path d="M114.5 546V523l22 -12V546Z" stroke="none" stroke-width="0" fill="#27755e" stroke-linecap="round" stroke-linejoin="round"></path>
+<path d="M148 546V478l22 -12V546Z" stroke="none" stroke-width="0" fill="#27755e" stroke-linecap="round" stroke-linejoin="round"></path>
+<path d="M181.5 546V507l22 -12V546Z" stroke="none" stroke-width="0" fill="#27755e" stroke-linecap="round" stroke-linejoin="round"></path>
+<path d="M215 546V526l22 -12V546Z" stroke="none" stroke-width="0" fill="#27755e" stroke-linecap="round" stroke-linejoin="round"></path>
+<path d="M248.5 546V534l22 -12V546Z" stroke="none" stroke-width="0" fill="#27755e" stroke-linecap="round" stroke-linejoin="round"></path>
+<path d="M282 546V464l22 -12V546Z" stroke="none" stroke-width="0" fill="#27755e" stroke-linecap="round" stroke-linejoin="round"></path>
+<path d="M315.5 546V494l22 -12V546Z" stroke="none" stroke-width="0" fill="#27755e" stroke-linecap="round" stroke-linejoin="round"></path>
+<path d="M349 546V518l22 -12V546Z" stroke="none" stroke-width="0" fill="#27755e" stroke-linecap="round" stroke-linejoin="round"></path>
+<path d="M382.5 546V456l22 -12V546Z" stroke="none" stroke-width="0" fill="#27755e" stroke-linecap="round" stroke-linejoin="round"></path>
+<path d="M416 546V500l22 -12V546Z" stroke="none" stroke-width="0" fill="#27755e" stroke-linecap="round" stroke-linejoin="round"></path>
+<path d="M449.5 546V440l22 -12V546Z" stroke="none" stroke-width="0" fill="#27755e" stroke-linecap="round" stroke-linejoin="round"></path>
+<path d="M483 546V461l22 -12V546Z" stroke="none" stroke-width="0" fill="#27755e" stroke-linecap="round" stroke-linejoin="round"></path>
+<path d="M516.5 546V504l22 -12V546Z" stroke="none" stroke-width="0" fill="#27755e" stroke-linecap="round" stroke-linejoin="round"></path>
+<path d="M550 546V411l22 -12V546Z" stroke="none" stroke-width="0" fill="#27755e" stroke-linecap="round" stroke-linejoin="round"></path>
+<path d="M583.5 546V468l22 -12V546Z" stroke="none" stroke-width="0" fill="#27755e" stroke-linecap="round" stroke-linejoin="round"></path>
+<path d="M617 546V503l22 -12V546Z" stroke="none" stroke-width="0" fill="#27755e" stroke-linecap="round" stroke-linejoin="round"></path>
+<path d="M650.5 546V387l22 -12V546Z" stroke="none" stroke-width="0" fill="#27755e" stroke-linecap="round" stroke-linejoin="round"></path>
+<path d="M684 546V449l22 -12V546Z" stroke="none" stroke-width="0" fill="#27755e" stroke-linecap="round" stroke-linejoin="round"></path>
+<path d="M717.5 546V269l22 -12V546Z" stroke="none" stroke-width="0" fill="#e95925" stroke-linecap="round" stroke-linejoin="round"></path>
+<path d="M751 546V489l22 -12V546Z" stroke="none" stroke-width="0" fill="#a6dbc2" stroke-linecap="round" stroke-linejoin="round"></path>
+<path d="M784.5 546V511l22 -12V546Z" stroke="none" stroke-width="0" fill="#a6dbc2" stroke-linecap="round" stroke-linejoin="round"></path>
+<path d="M818 546V426l22 -12V546Z" stroke="none" stroke-width="0" fill="#a6dbc2" stroke-linecap="round" stroke-linejoin="round"></path>
+<path d="M851.5 546V474l22 -12V546Z" stroke="none" stroke-width="0" fill="#a6dbc2" stroke-linecap="round" stroke-linejoin="round"></path>
+<path d="M885 546V448l22 -12V546Z" stroke="none" stroke-width="0" fill="#a6dbc2" stroke-linecap="round" stroke-linejoin="round"></path>
+<path d="M918.5 546V484l22 -12V546Z" stroke="none" stroke-width="0" fill="#a6dbc2" stroke-linecap="round" stroke-linejoin="round"></path>
+<path d="M952 546V329l22 -12V546Z" stroke="none" stroke-width="0" fill="#a6dbc2" stroke-linecap="round" stroke-linejoin="round"></path>
+<path d="M985.5 546V513l22 -12V546Z" stroke="none" stroke-width="0" fill="#a6dbc2" stroke-linecap="round" stroke-linejoin="round"></path>
+<path d="M1019 546V489l22 -12V546Z" stroke="none" stroke-width="0" fill="#a6dbc2" stroke-linecap="round" stroke-linejoin="round"></path>
+<path d="M1052.5 546V171l22 -12V546Z" stroke="none" stroke-width="0" fill="#e95925" stroke-linecap="round" stroke-linejoin="round"></path>
+<path d="M1086 546V451l22 -12V546Z" stroke="none" stroke-width="0" fill="#a6dbc2" stroke-linecap="round" stroke-linejoin="round"></path>
+<path d="M1119.5 546V493l22 -12V546Z" stroke="none" stroke-width="0" fill="#a6dbc2" stroke-linecap="round" stroke-linejoin="round"></path>
+<path d="M1153 546V468l22 -12V546Z" stroke="none" stroke-width="0" fill="#a6dbc2" stroke-linecap="round" stroke-linejoin="round"></path>
+<path d="M1186.5 546V387l22 -12V546Z" stroke="none" stroke-width="0" fill="#a6dbc2" stroke-linecap="round" stroke-linejoin="round"></path>
+<path d="M1220 546V480l22 -12V546Z" stroke="none" stroke-width="0" fill="#a6dbc2" stroke-linecap="round" stroke-linejoin="round"></path>
+<path d="M1253.5 546V316l22 -12V546Z" stroke="none" stroke-width="0" fill="#a6dbc2" stroke-linecap="round" stroke-linejoin="round"></path>
+<path d="M1287 546V403l22 -12V546Z" stroke="none" stroke-width="0" fill="#a6dbc2" stroke-linecap="round" stroke-linejoin="round"></path>
+<path d="M729 263V120H1063V162" stroke="#e95925" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 7"></path>
+<circle cx="729" cy="263" r="10" fill="white" stroke="#e95925" stroke-width="5"></circle>
+<circle cx="1063" cy="162" r="10" fill="white" stroke="#e95925" stroke-width="5"></circle>
+<rect x="813" y="96" width="177" height="48" fill="#d0f3db" rx="23"></rect>
+<text x="901" y="127" font-family="Consolas, monospace" font-size="23" font-weight="700" fill="#123c32" text-anchor="middle">L9 → L59</text>
+</svg>

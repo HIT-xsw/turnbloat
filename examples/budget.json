@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "max": {
+    "repeatedMediaBytes": 262144,
+    "compactClusters": 0,
+    "largeToolOutputs": 1
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "version": 1,
+  "max": { "repeatedCalls": 3 },
+  "growth": { "repeatedMediaBytes": 0, "toolOutputBytes": 16384 }
+}

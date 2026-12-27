@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'none'; object-src 'none'; frame-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta name="color-scheme" content="light">
+  <title>Turnbloat</title>
+  <link rel="icon" href="ui/mark.svg">
+  <link rel="stylesheet" href="ui/styles.css">
+  <script src="lib/analyzer.js" defer></script>
+  <script src="examples/samples.js" defer></script>
+  <script src="ui/view.js" defer></script>
+  <script src="ui/profile.js" defer></script>
+  <script src="ui/details.js" defer></script>
+  <script src="ui/app.js" defer></script>
+</head>
+<body>
+  <div id="header"></div>
+  <main id="main" class="wrap">
+    <noscript>Enable JavaScript to analyze JSONL locally. 请启用 JavaScript 在本地分析 JSONL。</noscript>
+  </main>
+  <div id="footer"></div>
+  <div id="drop" hidden></div>
+  <div id="notice" role="status" aria-atomic="true"></div>
+  <div id="live" class="sr-only" aria-live="polite" aria-atomic="true"></div>
+  <dialog id="dialog" aria-labelledby="dialog-title"></dialog>
+  <input hidden type="file" id="open-file" accept=".jsonl,.ndjson,.txt,.log,.json" multiple>
+  <input hidden type="file" id="compare-file" accept=".jsonl,.ndjson,.txt,.log,.json">
+</body>
+</html>

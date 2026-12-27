@@ -1,0 +1,50 @@
+{
+  "name": "turnbloat",
+  "version": "0.1.0",
+  "description": "Find repeated media, large tool results and compaction clusters in Codex and Claude Code JSONL. Compare two sessions locally.",
+  "license": "MIT",
+  "main": "lib/analyzer.js",
+  "bin": {
+    "turnbloat": "bin/turnbloat.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node bin/turnbloat.js --sample both",
+    "test": "node --test",
+    "demo": "node bin/turnbloat.js --sample both",
+    "test:large": "node --max-old-space-size=64 --test test/large.test.js",
+    "test:e2e": "node e2e/run.mjs"
+  },
+  "files": [
+    "bin",
+    "lib",
+    "examples",
+    "test",
+    "e2e/package.json",
+    "e2e/package-lock.json",
+    "e2e/*.mjs",
+    "ui",
+    "index.html",
+    "README*",
+    "docs",
+    "LICENSE",
+    "THIRD_PARTY.md",
+    "SECURITY.md",
+    "CHANGELOG.md",
+    "CONTRIBUTING.md"
+  ],
+  "keywords": [
+    "jsonl",
+    "codex",
+    "claude-code",
+    "developer-tools",
+    "cli",
+    "coding-agents",
+    "profiling",
+    "offline",
+    "local-first",
+    "context-window"
+  ]
+}
